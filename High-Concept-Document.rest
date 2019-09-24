@@ -1,0 +1,89 @@
+**High Concept**
+
+	Concept
+
+	Player’s Goal
+
+		Survive and to reunite with your family.
+
+	Win/Loss Conditions
+		
+		Player survives, meets up with family
+		Player gets eaten or killed by other ghosts
+		Player gets burned and killed by light
+	
+	Context (Background Story)
+
+Design Goals
+	
+	Goals
+	
+	Player Experience
+		
+		Tension, horror, suspense, claustrophobic, vulnerability, fear, isolation, survival 
+
+	Principal Camera Model
+		
+		Camera will follow player most of the time moving left to right, zoom out and remain static on big maps, zoom in and camera shake for intense scenes
+
+	Primary Interaction Model
+
+Player Motivation
+
+	Player Motivation
+
+		
+
+	Player’s Role
+
+Target Market
+
+Software Survey
+
+	Game Genre
+
+		2D Horror Platformer
+
+	Similar Games
+
+		LIMBO
+		
+		Little Nightmares
+
+		Undertale
+
+Unique Game Features
+
+	Morality/Sanity Meter
+	Player Choice for method of play
+	Aggressive Combat Play vs. Tactical Passive Play
+	
+
+Unique Selling Points
+
+Game World
+
+	Basic Idea (World/Characters)
+	
+	Player/Character Motivation
+
+	“Special” Items or Locations
+
+	Aesthetics (art/sound direction)
+		
+		Gloomy, Melancholic, Mysterious, Foggy, Dark, Obscure, Frightening
+
+		Minimalistic most of the time, very creepy but subtle music
+		Loud and awful sounding music for scary scenes (i.e. chase scene)
+
+Lore
+
+	Various ghosts in history
+	https://en.wikipedia.org/wiki/Ghost_story#/media/File:Shunkosai_Hokuei_Obake.jpg
+
+Additional Art/Sound Direction Details
+
+
+
+
+
