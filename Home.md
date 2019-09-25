@@ -1,1 +1,1 @@
-Welcome to the 4GP6-Capstone wiki!
+Welcome to our capstone wiki!
