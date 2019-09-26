@@ -1,6 +1,8 @@
 **High Concept**
 
-	Concept
+**Concept**
+<game_name> is a single-player, 2D platformer in which the player plays as a cute, young baby ghost who has been tragically separated from his/her family. Lost, helpless and all alone, the player must survive a world filled with other hostile ghosts while trying to find his/her way back home. Along the way, the player will soon realize that 
+
 
 	Player’s Goal
 
