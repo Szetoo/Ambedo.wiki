@@ -1,0 +1,134 @@
+# **High Concept Document**
+
+## **High Concept**
+
+### **Concept**
+Ambedo is a single-player, 2D platformer in which the player plays as a cute, young baby ghost who has been tragically separated from his/her family. Lost, helpless and all alone, the player must find his/her way back home while trying to survive a world filled with other hostile ghosts. In this world, lights are harmful to ghosts so the player must also avoid all forms of light. Along the way, the player will soon realize that the decisions they make and how they choose to play the game, will have an immense impact on the character and the events that unfold.
+
+In order to survive in a hostile and dangerous environment, the player can choose to either kill enemies or flee from them. Ambedo will make use of a morality/sanity scale depending on the player's decisions. If the player chooses to kill enemies, they will become bigger and stronger but will also become less moral and sane. If a player chooses to flee, they will not get bigger and stronger but will retain their sanity. Combat mechanics will be the main focus for killing, while fleeing will focus on platforming mechanics. Size plays an important role in this game as it will either allow or prevent players from accessing certain areas of the map. Therefore, their chosen game play style will drastically impact the progression of the game. As the player treks through the levels of Ambedo and successfully reunites with the baby ghost's family, their morality and sanity will affect the final outcome of the game.
+
+### **Player’s Goal**
+The player has one goal: survive and make their way back to their family. The player will control the little baby ghost and maneuver their way across various levels, solving different puzzles, fighting different enemies and making crucial decisions that will impact the state of their character and the events that unfold. Both styles of play will feature their own respective sets of challenges and skills. 
+
+### **Win/Loss Conditions**
+In Ambedo, the player "wins" when they reunite with the little baby ghost's family. They achieve this by successfully passing/beating all levels within the game. Players can die in the game by either falling or other environmental hazards, being in light for too long or dying to enemies. Throughout the various levels, there will be checkpoints for the player to respawn at if they die. 
+	
+### Context (Background Story)
+In the universe of Ambedo, ghosts all begin as innocent entities. Through greed, murder and other immoral acts, ghosts become corrupted and begin to lose their sanity. They develop certain traits such as extreme aggression, lose any sense of themselves and lose most of their communication skills. While committing these acts, they also begin to merge with the environment around them. Their bodies transform and pick up object attributes such as lanterns, bushes, rocks. The more transfigured they look, chances are they have committed a lot of immoral actions. 
+
+For the baby ghost and his/her family, the family has opted to remain innocent and tries to live their lives in hiding away from any dangerous ghosts. They also run an orphanage and try to raise kids in such a way where they avoid the power of corruption and live a good life. While on a trip to train some kids, on their way back home they encounter the bridge that they usually cross when they bring kids out for training. Unfortunately this time when they crossed it, the bridge broke and the baby ghost fell through. Knowing how dangerous the unknown is, the family with deep sadness decides to just return home for the sake of those on this trip, leaving the baby ghost helpless and all alone.
+
+## **Design Goals**
+	
+### **Goal**
+The overall goal of Ambedo is to provide the player a gaming experience where they can choose how they want to play. While still maintaining a traditional 2D platforming and combat experience, we want to guide players to learn themselves that their actions and decisions have actual weight in this game and will impact the events that unfold. We also want to show the player that in the quest for power and strength, in this case by killing other ghosts to get stronger, other sacrifices must be made. Surviving and winning isn't always what a player may truly want and we go against the grain of normal platformers to showcase this. As there are different ways to play the game, it is a goal of Ambedo to provide a relatively similar level of difficulty no matter the method of play.
+	
+### **Player Experience**
+		
+The experience that we are trying to provide to players with Ambedo is to truly feel the weight of their actions and decisions. We want to give players autonomy within the world we created and show them the consequences of their actions. Feelings such as guilt, regret, confusion, understanding and acceptance are just some of the various feelings that would occur when they understand the weight of their decisions. 
+
+We also don't want players to feel as if they can erase their actions. What's done is done and if they want to change how the events unfold, they will need to start all over again. This sense of engagement allows for replay-ability of the game and may lead to a more cautious approach when making decisions.
+
+### **Principal Camera Model**
+		
+In Ambedo, the camera will follow the player most of the time moving left to right, zooming out and remaining static on big maps. For certain cutscenes and keypoints, the camera will fade to black to indicate a significant transition. This will be used at the beginning of the game when the baby ghost gets separated from the family and after every major boss. 
+
+### **Primary Interaction Model**
+
+The player can either use a keyboard or a controller to move. On the keyboard, they player can use the arrow keys to move, spacebar to jump, the "d" key to interact and the "f" key to fight. The escape key will be used to access menu options. The controller will follow normal bindings. We will allow the play to customize their bindings for personalization purposes.
+
+
+## **Player Motivation**
+
+### **Player Motivation**
+
+In Ambedo, players are given the opportunity to choose how they would like to play the game, while still maintaining most of the fundamental basics of a platforming game. Understanding that their choices will impact the state of the character and the events of the game will put an extra weight on how they choose to play. Player's will also be given the opportunity to overcome challenging puzzles, while slowly uncovering how hostile this world can be. Furthermore, due to the nature of Ambedo, replayability will be a significant motivation as players will have to replay the game in a different way in order to discover different events and endings.
+		
+### **Player’s Role**
+
+The player's role in Ambedo will be to play as the main character which starts off as a cute little baby ghost. As the player tries to find their way back to the ghost's family, they will have to overcome several levels that feature various puzzles and challenging enemies. Throughout the game, there will also be key events such as bosses/boss levels which will significantly impact the state of the character and the events of the game. The platforming aspect in this game will include traditional platforming challenges such as movement, timing, stealth and other skills. The player can also, if they choose to do so, fight enemies and improve their mechanics in that regard through strength and general experience.
+
+## **Target Market**
+
+The target audience for this game will be all levels of gamers looking for a nice little twist on the generic 2D platforming experience. Players, even those new to the genre, will be able to quickly learn the intuitive mechanics of the game. Additionally, since this game offers the player multiple ways to play the game, players are able to defer to different play methods that may be more suitable to their style. As the narrative will feature a plentiful amount of violence and disturbing imagery, Ambedo will fall around the Teen rating according to ESRB ratings.
+
+
+## **Software Survey**
+
+### **Game Genre**
+
+Ambedo is a 2D Puzzle/Combat Platformer.
+
+### **Similar Games**
+
+**Undertale**
+
+A huge inspiration for Ambedo is a RPG game called Undertale made by Toby Fox. In Undertale, the player's choices significantly impact the events of the game, even so much to lead to different endings. These choices also lead to different playstyles; featuring an aggressive vs. passive method of play which is similar to the gaming experience that Ambedo strives for. The decisions in Undertale have extreme weights to them and a player cannot simply undo their mistakes without starting over. Ambedo is also strict in that aspect as we want our player to feel the weight of their decisions and all the associated feelings that come with it. Undertale is also an inspiration in regards to the art style of our game. Our game will feature pixel graphics similar to that of Undertale but with a more smooth and gloomy look/feel.
+		
+**Little Nightmares**
+
+Another inspiration for Ambedo is a game produced by Tarsier Studios. In Little Nightmares, the player plays as a helpless child that must survive a treacherous environment filled with hostile enemies. The player must solve various puzzles for both a platforming aspect and a stealth aspect. As the player progresses through the story, it is apparent that the character shares certain traits with the hostile environment and slowly begins to lose their innocence all the way to the climactic end. For our game, we wanted to feature a loss of innocence of our main character to show the tragic results of surviving in a hostile environment. We also wanted to feature that feeling of helplessness that was so prevalent in Little Nightmares.
+
+**Limbo**
+
+Limbo is another amazing 2D side-scrolling puzzle platformer made by Studio Playhead where the player plays a boy that must trek through dangerous environments in search of his lost sister. The atmosphere and art style is very eerie and the presentation overall is very melancholic, dark and gloomy. As the character in Limbo is also helpless and can only manipulate the environment around him to survive, we also wanted to feature that as an aspect in Ambedo, while keeping the presentation to also be very eerie and dark.
+
+
+## **Unique Game Features**
+
+1. Morality/Sanity meter that changes depending on the players's choices and actions. As the character loses its sanity and innocence, there is no returning to previous states as actions in this game cannot be undone. The state of this meter will significantly impact both the character and the events of the game.
+	
+2. Unique styles of play in which the player can choose how they want to play either due to preferred style, experimentation/discovery or replayability. Players are not forced to commit to one style of play, giving them the freedom to choose. Players can either choose a passive method of play, which has an increased focus on traditional platforming mechanics, or they can choose an aggressive/violent method of play, which will focus more on combat mechanics. Players can also mix and match methods of play throughout the various levels of the game.
+
+3. Ambedo offers a high level of replayability. Due to the nature of the game, the player must replay the game in order to access different endings/outcomes. This allows players to implement different playstyles and get the full experience that Ambedo has to offer.
+
+
+## **Unique Selling Points**
+
+* An interesting twist on the traditional platforming genre
+* Unique and distinct playstyles for all fans of the platforming genre
+* A haunting and memorable art design and atmosphere
+* Famous ghosts across cultures and history
+* Replayability along with intense endings
+* Various environments that offer new challenges
+
+## **Game World**
+
+### **Basic Idea (World/Characters)**
+
+The world of Ambedo is called Nodus Tollens and is filled with various entities known as ghosts. All ghosts when born start off as innocent beings and through sinister/immoral acts, they become more violent, aggressive and lose a sense of themselves. Those that are obsessed with and seek power can slay other ghosts in order to become more powerful, but not without a cost. As ghosts become more powerful, they begin to absorb objects around them and their physical characteristics will also mimic the environment that surrounds them. Ghosts also live in the darkness and light is deadly to them. A ghost can withstand some time in the light but will quickly perish if light touches them for too long. 
+
+The baby ghost is an unnamed ghost that is a part of a ghost family. The ghost family, unlike the majority of ghosts in this hostile world runs an orphanage. The family raises ghost kids and tries to teach them the way of a non violent life. They also teach the kids how to survive in the real world. Tragically when taking a group of kids out to train them, on their way back the bridge that they must cross to return breaks and one of the kids gets left behind. The family cannot afford to look for the child as it is too dangerous. The baby ghost, all and alone and helpless must find their way back to the family or will be a tragic victim of this hostile world.
+
+
+### **Player/Character Motivation**
+
+* The motivation of the player is to survive the treacherous world Nodus Tollens and return back to the family. The player must solve various challenging puzzles, fight difficult and unique enemies and can also choose how they would like the play the game.
+
+* The motivation of the unnamed baby ghost is to simply survive and return to its family. In a hostile world, the baby ghost must take any means to return safely.
+
+* The motivation of the family is to protect all innocent children that they raise. They are trying to find and foster good in an extremely cruel world.
+
+* The motivation of the enemy ghosts is to consume all that surrounds them by killing other ghosts. They thirst for power and are obsessed with the idea of it. Most of them have lost all sense of themselves and operate only on instinct.
+
+### **“Special” Items or Locations**
+
+
+
+### **Aesthetics (art/sound direction)**
+		
+		Gloomy, Melancholic, Mysterious, Foggy, Dark, Obscure, Frightening
+
+		Minimalistic most of the time, very creepy but subtle music
+		Loud and awful sounding music for scary scenes (i.e. chase scene)
+
+## **Lore**
+
+In Ambedo, the world is called Nodus Tollens. It is a cruel world filled with ghosts. All ghosts start off innocent, but are quickly consumed by cruelty and a thirst for power. By killing other ghosts, ghosts can become stronger but will being to lose a sense of themselves. The more they kill, the more they begin to consume those around them, even inanimate objects. They become more powerful, bigger and become disfigured physically. The family is trying to find and foster good as best they can in a cruel world. They do not agree with how the world works and tries their best to raise ghost kids with this mentality. They own and run an orphanage which is a safe haven from hostile ghosts. In order for the child ghosts to truly survive in Nodus Tollens, the parents sometimes take children outside the haven to train them on how to survive. They usually follow a safe path that no other hostile ghosts know of. To cross outside the safe haven, they must cross a damaged bridge to the other side. On the return of one of the trips, a part of the bridge breaks and a baby ghost tragically gets left behind. This is where the story of Ambedo begins.
+
+## **Additional Art/Sound Direction Details**
+
+
+
+
+
