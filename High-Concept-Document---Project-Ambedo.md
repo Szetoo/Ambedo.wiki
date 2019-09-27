@@ -117,10 +117,10 @@ The baby ghost is an unnamed ghost that is a part of a ghost family. The ghost f
 
 ### **Aesthetics (art/sound direction)**
 		
-		Gloomy, Melancholic, Mysterious, Foggy, Dark, Obscure, Frightening
+		We want a minimalistic art style, giving the game an overall depressing, gloomy, melancholic, and mysterious feel. We definitely want to include horror elements through the environment, with a lot of things that can't be seen clearly (dark corridors, fog) while keeping platforms and gameplay elements obvious and separate from purely aesthetic elements. To add to this feeling of dread, we want enemies that look super unnatural (although humanoid in a lot of cases), but still look like they “belong” in the environment, which means the ghosts will be significantly darker than the player, but light enough that they can actually be seen. This will be in direct contrast to the cute, innocent player character, which will play into our idea that ghosts reflect their immediate environment as they kill people.  I.e. the player sees a really messed-up ghost, they wonder what it must have done to get that messed up. We also want this idea to be reflected by the player’s actions as well; as the player kills enemies, the sprite will slowly become darker, as if it “belongs” more in its cruel environment.
 
-		Minimalistic most of the time, very creepy but subtle music
-		Loud and awful sounding music for scary scenes (i.e. chase scene)
+The music is going to be ambient, if existent at all, for the levels. Even when the player is in combat situations throughout the level, the music shouldn’t change. Our reasoning for this is that the level itself is not changing despite the players’ actions, so the music shouldn’t either. We only really want two songs per level: a slow, ambient piece for the level itself, and a slightly hectic/panicked sounding piece for the boss fights. In order to add to the sense of unease/paranoia, our sound effects not directly caused by the player character are going to have a similar ambient tone so the player won’t be entirely sure if the sound they’re hearing is coming from something in game or not. The player’s sound effects should be sound soft or echo-y at first, then become crunchier as the player kills more. As a simple example, the player hitting a ghost at first should sound similar to the real-life action of hitting a pillow with a section of PVC pipe, then should turn into smashing a watermelon with the same piece of pipe. It should still be ambient in order to fit with the rest of the game.
+
 
 ## **Lore**
 
