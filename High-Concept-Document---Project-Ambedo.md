@@ -133,7 +133,7 @@ In the Ambedo, generally players will be able to complete level into two ways. O
 
 4.Hidden room  — This room is design to give the player the throwing weapon. The entrance has restrictions on the size of the player.  
  
-5.Tunnel —  Tunnel is the entrance for a place that only certain size of the character is allowed 
+5.Tunnel —  Tunnel is the entrance for a place that only certain size of the character is allowed. 
 	
 
 ### **Aesthetics (art/sound direction)**
