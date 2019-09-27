@@ -14,31 +14,39 @@ The player has one goal: survive and make their way back to their family. The pl
 In Nodus Tollens, the player "wins" when they reunite with the little baby ghost's family. They achieve this by successfully passing/beating all levels within the game. Players can die in the game by either falling or other environmental hazards, being in light for too long or dying to enemies. Throughout the various levels, there will be checkpoints for the player to respawn at if they die. 
 	
 ### Context (Background Story)
-In the universe of Nodus Tollens, ghosts all begin as innocent entities. Through greed, murder and other immoral acts, ghosts become corrupted and begin to lose their sanity. Gho
+In the universe of Nodus Tollens, ghosts all begin as innocent entities. Through greed, murder and other immoral acts, ghosts become corrupted and begin to lose their sanity. They develop certain traits such as extreme aggression, lose any sense of themselves and lose most of their communication skills. While committing these acts, they also begin to merge with the environment around them. Their bodies transform and pick up object attributes such as lanterns, bushes, rocks. The more transfigured they look, chances are they have committed a lot of immoral actions. 
 
-Design Goals
+For the baby ghost and his/her family. The family has opted to remain innocent and tries to live their lives in hiding away from any dangerous ghosts. While trying to gather food, on the way back home they encounter the bridge that they usually cross when looking for food. Unfortunately this time when they crossed it, the bridge broke and the baby ghost fell through. Knowing how dangerous the unknown is, the family with deep sadness decides to just return home for the sake of the whole family, leaving the baby ghost helpless and all alone.
+
+**## Design Goals**
 	
-	Goals
+**### Goal**
+The overall goal of Nodus Tollens is to provide the player a gaming experience where they can choose how they want to play. While still maintaining a traditional 2D platforming and combat experience, we want to guide players to learn themselves that their actions and decisions have actual weight in this game and will impact the events that unfold. We also want to show the player that in the quest for power and strength, in this case by killing other ghosts to get stronger, other sacrifices must be made. Surviving and winning isn't always what a player may truly want and we go against the grain of normal platformers to showcase this.
 	
-	Player Experience
+**### Player Experience**
 		
-		Tension, horror, suspense, claustrophobic, vulnerability, fear, isolation, survival 
+The experience that we are trying to provide to players with Nodus Tollens is to truly feel the weight of their actions and decisions. We want to give players autonomy within the world we created and show them the consequences of their actions. Feelings such as guilt, regret, confusion, understanding and acceptance are just some of the various feelings that would occur when they understand the weight of their decisions. 
 
-	Principal Camera Model
+We also don't want players to feel as if they can erase their actions. What's done is done and if they want to change how the events unfold, they will need to start all over again. This sense of engagement allows for replay-ability of the game and may lead to a more cautious approach when making decisions.
+
+### Principal Camera Model
 		
-		Camera will follow player most of the time moving left to right, zoom out and remain static on big maps, zoom in and camera shake for intense scenes
+In Nodus Tollens, the camera will follow the player most of the time moving left to right, zoom out and remain static on big maps. 
 
-	Primary Interaction Model
+### Primary Interaction Model
 
-Player Motivation
+The player can either use a keyboard or a controller to move. On the keyboard, they player can use the arrow keys to move, spacebar to jump, the "d" key to interact and the "f" key to fight. The escape key will be used to access menu options. The controller will follow normal bindings. We will allow the play to customize their bindings for personalization purposes.
 
-	Player Motivation
+
+## Player Motivation
+
+### Player Motivation
 
 		
 
-	Player’s Role
+### Player’s Role
 
-Target Market
+## Target Market
 
 Software Survey
 
