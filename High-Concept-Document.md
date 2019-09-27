@@ -42,25 +42,37 @@ The player can either use a keyboard or a controller to move. On the keyboard, t
 
 ### **Player Motivation**
 
+In Nodus Tollens, players are given the opportunity to choose how they would like to play the game, while still maintaining most of the fundamental basics of a platforming game. Understanding that their choices will impact the state of the character and the events of the game will put an extra weight on how they choose to play. Player's will also be given the opportunity to overcome challenging puzzles, while slowly uncovering how hostile this world can be. Furthermore, due to the nature of Nodus Tollens, replayability will be a significant motivation as players will have to replay the game in a different way in order to discover different events and endings.
 		
+### **Player’s Role**
 
-### Player’s Role
+The player's role in Nodus Tollens will be to play as the main character which starts off as a cute little baby ghost. As the player tries to find their way back to the ghost's family, they will have to overcome several levels that feature various puzzles and challenging enemies. Throughout the game, there will also be key events such as bosses/boss levels which will significantly impact the state of the character and the events of the game. The platforming aspect in this game will include traditional platforming challenges such as movement, timing, stealth and other skills. The player can also, if they choose to do so, fight enemies and improve their mechanics in that regard through strength and general experience.
 
-## Target Market
+## **Target Market**
 
-Software Survey
+The target audience for this game will be all levels of gamers looking for a nice little twist on the generic 2D platforming experience. Players, even those new to the genre, will be able to quickly learn the intuitive mechanics of the game. Additionally, since this game offers the player multiple ways to play the game, players are able to defer to different play methods that may be more suitable to their style. As the narrative will feature a plentiful amount of violence and disturbing imagery, Nodus Tollens will fall around the Teen rating according to ESRB ratings.
 
-	Game Genre
 
-		2D Horror Platformer
+## **Software Survey**
 
-	Similar Games
+### **Game Genre**
 
-		LIMBO
+Nodus Tollens is a 2D Puzzle/Combat Platformer.
+
+### **Similar Games**
+
+**Undertale**
+
+A huge inspiration for Nodus Tollens is a RPG game called Undertale made by Toby Fox. In Undertale, the player's choices significantly impact the events of the game, even so much to lead to different endings. These choices also lead to different playstyles; featuring an aggressive vs. passive method of play which is similar to the gaming experience that Nodus Tollens strives for. The decisions in Undertale have extreme weights to them and a player cannot simply undo their mistakes without starting over. Nodus Tollens is also strict in that aspect as we want our player to feel the weight of their decisions and all the associated feelings that come with it. Undertale is also an inspiration in regards to the art style of our game. Our game will feature pixel graphics similar to that of Undertale but with a more smooth and gloomy look/feel.
 		
-		Little Nightmares
+**Little Nightmares**
 
-		Undertale
+Another inspiration for Nodus Tollens is a game produced by Tarsier Studios. In Little Nightmares, the player plays as a helpless child that must survive a treacherous environment filled with hostile enemies. The player must solve various puzzles for both a platforming aspect and a stealth aspect. As the player progresses through the story, it is apparent that the character shares certain traits with the hostile environment and slowly begins to lose their innocence all the way to the climactic end. For our game, we wanted to feature a loss of innocence of our main character to show the tragic results of surviving in a hostile environment. We also wanted to feature that feeling of helplessness that was so prevalent in Little Nightmares.
+
+**Limbo**
+
+Limbo is another amazing 2D side-scrolling puzzle platformer made by Studio Playhead where the player plays a boy that must trek through dangerous environments in search of his lost sister. The atmosphere and art style is very eerie and the presentation overall is very melancholic, dark and gloomy. As the character in Limbo is also helpless and can only manipulate the environment around him to survive, we also wanted to feature that as an aspect in Nodus Tollens, while keeping the presentation to also be very eerie and dark.
+
 
 Unique Game Features
 
