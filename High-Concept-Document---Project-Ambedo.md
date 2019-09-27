@@ -128,7 +128,7 @@ In Ambedo, the world is called Nodus Tollens. It is a cruel world filled with gh
 
 ## **Additional Art/Sound Direction Details**
 
-
-
+Royalty free horror music (CC License)
+https://patrickdearteaga.com/horror-music/
 
 
