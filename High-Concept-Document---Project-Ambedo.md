@@ -117,23 +117,23 @@ The baby ghost is an unnamed ghost that is a part of a ghost family. The ghost f
 
 In the Ambedo, generally players will be able to complete level into two ways. One way to clear a level is to kill all the enemies. The other way is to dodge all the obstacles. To empower the player to do that we design three items which are melee weapon, light torch and throwing weapons.
 
-*Melee weapons — It could be a sword or a dagger. It will be picked at the early game. The player can use it to kill the enemy or boss in the level. The player can use it for unlimited times.
+1.Melee weapons — It could be a sword or a dagger. It will be picked at the early game. The player can use it to kill the enemy or boss in the level. The player can use it for unlimited times.
 
-*Throwing weapons — It could be a stone or a piece of wood. It only can be used for one-time. It can stun or freeze to the enemy. It can be found in the hidden room on each level.
+2.Throwing weapons — It could be a stone or a piece of wood. It only can be used for one-time. It can stun or freeze to the enemy. It can be found in the hidden room on each level.
 
-*Light torch  — It will be picked at the beginning of the game. It will be a key component to solve some puzzles. It could be also used as a weapon to stop some enemy or boss. The player can use it for unlimited times.
+3.Light torch  — It will be picked at the beginning of the game. It will be a key component to solve some puzzles. It could be also used as a weapon to stop some enemy or boss. The player can use it for unlimited times.
 	
 **Special Location**
 	
-*Bridge — Bridge is the start scene and end scene in the Ambedo. The different ending will lead to a different looking of the bridge.
+1.Bridge — Bridge is the start scene and end scene in the Ambedo. The different ending will lead to a different looking of the bridge.
 
-*Orphanage —  It is the destination of the player. It is the home of the ghost.
+2.Orphanage —  It is the destination of the player. It is the home of the ghost.
 
-*Boss room — Every level will have a boss room. This room will contain traps, bosses, other enemy and the exit.
+3.Boss room — Every level will have a boss room. This room will contain traps, bosses, other enemy and the exit.
 
-*Hidden room  — This room is design to give the player the throwing weapon. The entrance has restrictions on the size of the player.  
+4.Hidden room  — This room is design to give the player the throwing weapon. The entrance has restrictions on the size of the player.  
  
-*Tunnel —  Tunnel is the entrance for a place that only certain size of the character is allowed 
+5.Tunnel —  Tunnel is the entrance for a place that only certain size of the character is allowed 
 	
 
 ### **Aesthetics (art/sound direction)**
