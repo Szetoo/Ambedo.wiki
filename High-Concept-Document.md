@@ -21,7 +21,7 @@ For the baby ghost and his/her family. The family has opted to remain innocent a
 ## **Design Goals**
 	
 ### **Goal**
-The overall goal of Nodus Tollens is to provide the player a gaming experience where they can choose how they want to play. While still maintaining a traditional 2D platforming and combat experience, we want to guide players to learn themselves that their actions and decisions have actual weight in this game and will impact the events that unfold. We also want to show the player that in the quest for power and strength, in this case by killing other ghosts to get stronger, other sacrifices must be made. Surviving and winning isn't always what a player may truly want and we go against the grain of normal platformers to showcase this.
+The overall goal of Nodus Tollens is to provide the player a gaming experience where they can choose how they want to play. While still maintaining a traditional 2D platforming and combat experience, we want to guide players to learn themselves that their actions and decisions have actual weight in this game and will impact the events that unfold. We also want to show the player that in the quest for power and strength, in this case by killing other ghosts to get stronger, other sacrifices must be made. Surviving and winning isn't always what a player may truly want and we go against the grain of normal platformers to showcase this. As there are different ways to play the game, it is a goal of Nodus Tollens to provide a relatively similar level of difficulty no matter the method of play.
 	
 ### **Player Experience**
 		
@@ -74,14 +74,23 @@ Another inspiration for Nodus Tollens is a game produced by Tarsier Studios. In 
 Limbo is another amazing 2D side-scrolling puzzle platformer made by Studio Playhead where the player plays a boy that must trek through dangerous environments in search of his lost sister. The atmosphere and art style is very eerie and the presentation overall is very melancholic, dark and gloomy. As the character in Limbo is also helpless and can only manipulate the environment around him to survive, we also wanted to feature that as an aspect in Nodus Tollens, while keeping the presentation to also be very eerie and dark.
 
 
-Unique Game Features
+## **Unique Game Features**
 
-	Morality/Sanity Meter
-	Player Choice for method of play
-	Aggressive Combat Play vs. Tactical Passive Play
+1. Morality/Sanity meter that changes depending on the players's choices and actions. As the character loses its sanity and innocence, there is no returning to previous states as actions in this game cannot be undone. The state of this meter will significantly impact both the character and the events of the game.
 	
+2. Unique styles of play in which the player can choose how they want to play either due to preferred style, experimentation/discovery or replayability. Players are not forced to commit to one style of play, giving them the freedom to choose. Players can either choose a passive method of play, which has an increased focus on traditional platforming mechanics, or they can choose an aggressive/violent method of play, which will focus more on combat mechanics. Players can also mix and match methods of play throughout the various levels of the game.
 
-Unique Selling Points
+3. Nodus Tollens offers a high level of replayability. Due to the nature of the game, the player must replay the game in order to access different endings/outcomes. This allows players to implement different playstyles and get the full experience that Nodus Tollens has to offer.
+
+
+## **Unique Selling Points**
+
+* An interesting twist on the traditional platforming genre
+* Unique and distinct playstyles for all fans of the platforming genre
+* A haunting and memorable art design and atmosphere
+* Famous ghosts across cultures and history
+* Replayability along with intense endings
+* Various environments that offer new challenges
 
 Game World
 
