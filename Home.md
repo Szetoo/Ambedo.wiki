@@ -1,1 +1,1 @@
-Welcome to our capstone wiki!
+Welcome to the wiki for our capstone: Project Ambedo
