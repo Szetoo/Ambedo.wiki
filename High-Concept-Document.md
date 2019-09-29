@@ -11,7 +11,7 @@ Ultimately, the player may combat or flee enemies, which contributes to the sani
 The player has one main goal: survive and return to their family. The player will control the young ghost and choose between solving combat puzzles, or platforming puzzles. Both styles of play will feature their own respective sets of challenges and skills. 
 
 ### **Win/Loss Conditions**
-In Ambedo, the player "wins" when they return the young ghost to their family. They achieve this by successfully passing/beating all levels within the game. Players can die in the game by either falling or other environmental hazards, being in light for too long, or dying to enemies. Throughout the various levels, there will be checkpoints for the player to respawn if they die. 
+The game completes when the player returns the young ghost to their family. They achieve completion by successfully completing each level, each ending with a boss. For any given level, the player can be damaged by enemies, take falling and environmental damage, or fall out of bounds. Throughout the various levels, there will be checkpoints for the player to respawn if they die.
 	
 ### Context (Background Story)
 In the universe of Ambedo, ghosts all begin as innocent entities. Through greed, murder and other immoral acts, ghosts become corrupted and begin to lose their sanity. They develop certain traits such as extreme aggression, lose any sense of themselves and lose most of their communication skills. While committing these acts, they also begin to merge with the environment around them. Their bodies transform and pick up object attributes such as lanterns, bushes, rocks. The more transfigured they look, chances are they have committed a lot of immoral actions. 
