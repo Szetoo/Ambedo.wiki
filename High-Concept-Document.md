@@ -129,15 +129,15 @@ In Ambedo, players will be able to complete level into two ways. One way to clea
 	
 **Special Location**
 	
-1. Bridge — Bridge is the start scene and end scene in Ambedo. The different ending will lead to a different look of the bridge.
+1. Bridge — It is a narrow stone bridge. There is a river 10 meters under the stone bridge. The bridge is the start scene and end scene in the Ambedo. The different ending will lead to a different looking of the bridge. In the beginning, the bridge looks aged and rough with the setting of a clear night. In the happy ending, the bridge looks shine and good with the setting of a bright morning. In the bad ending, the bridge looks damaged with the setting of a cloudy night.
 
-2. Orphanage —  It is the destination of the player. It is the home of the ghost and its family.
+2. Orphanage — It is a small, tall and Baroque architecture style building. It is the destination of the player. It looks slightly different from the ambient environment. It will look brighter and cleaner since it is the home of the ghost.
 
-3. Boss room — Every level will have a boss room. This room will contain traps, bosses, other enemies and the exit.
+3. Boss room — Every level will have a boss room. This room will contain traps, bosses, other enemies, and the exit. Every room will have a different theme which will be corresponding to the theme of the level design.
 
-4. Hidden room  — This room is designed to give the player the throwing weapon. The entrance has restrictions based on the size of the player.  
- 
-5. Tunnel —  Tunnel is the entrance for a place that only certain size of the character is allowed. 
+4. Hidden room — This room is design to give the player the throwing weapon. The entrance has restrictions on the size of the player. Since it is a treasure room so the general theme will be bright. There will be some golden coins and a stunning diamond in the background.
+
+5. Tunnel — Tunnel is the entrance for a place that only a certain size of character is allowed. The wall inside the tunnel shows a lot of marks of digging. The environment will be very dark. Only a few lights inside and they are 50 meters away from each other. The rock's color is dark brown. 
 	
 
 ### **Aesthetics (art/sound direction)**
