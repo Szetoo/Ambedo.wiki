@@ -10,6 +10,8 @@ Ultimately, the player may combat or flee enemies, which contributes to the sani
 ### **Player’s Goal**
 The player has one main goal: survive and return to their family. The player will control the young ghost and choose between solving combat puzzles, or platforming puzzles. Both styles of play will feature their own respective sets of challenges and skills. 
 
+The game will have a morality system that will affect gameplay. Throughout any given level, the player can choose to either kill enemy ghosts or avoid them. Killing ghosts will increase a value that determines your level of violence throughout the level. Each ghost will have a certain "weight", so killing some ghosts will add to your level of violence more than others. This value cannot go down. There will be visual cues to how violent you are in a level; the blue-ish light surrounding the ghost will pulse red faster and faster as the value gets higher. Once you've passed a certain threshold, a flag will be set that states you played the level "violently". Killing enemies past this point will not affect anything. The boss fight will be directly affected by this flag. If the flag has been set, you _have_ to kill the boss. If the flag has not been set, you _have_ to avoid/escape/trap it, depending on the boss. Avoiding the boss will not affect the player in any way. Killing the boss will change the player's visual appearance, i.e. changing the sprite and making the character physically larger, and will increase the player's health. These changes cannot be undone. 
+
 ### **Win/Loss Conditions**
 The game completes when the player returns the young ghost to their family. They achieve completion by successfully completing each level, each ending with a boss. For any given level, it is possible for the player to die and revert back to a previous checkpoint. We are not going to have a life counter, nor are we going to have a "game over" screen; when the player dies, their punishment will be to lose level progress by reverting back to a specific checkpoint. If it's during the boss fight, they will have to restart the fight from the beginning. 
 
@@ -19,7 +21,9 @@ The player can die in one of three ways:
      -Lit areas will be clearly identifiable to the player
 3. Falling into a bottomless pit (instant kill)
 
-The player will have a set amount of health that slowly regenerates for a while after taking damage. Instead of GUI elements, the player will have visual/audio cues as to how much damage they've taken, such as increasingly muffled sound effects, screen distortion, and zooming the camera closer to the player. These effects will fade as the player regains health before returning to normal.
+The player will have a set amount of health that slowly regenerates for a while after taking damage. This will be the only way of recovering lost health. Instead of GUI elements, the player will have visual/audio cues as to how much damage they've taken, such as increasingly muffled sound effects, screen distortion, and zooming the camera closer to the player. These effects will fade as the player regains health before returning to normal.
+
+As the player's morality decreases (i.e. as they kill more bosses), their max health will go up. Enemies will take longer to kill the player, and they can stay in the light for longer periods of time before dying. Bottomless pits will remain an instant kill.
 
 	
 ### Context (Background Story)
