@@ -95,6 +95,7 @@ Celeste is a platforming video game by Canadian video game developers Matt Thors
 Ori and the Blind Forest is a platform-adventure Metroidvania video game developed by Moon Studios and published by Microsoft Studios. This game used a great atmosphere of background art style and an ancient background music and sound effect. Although the player movement is not smooth and clear in this game, Ambedo’s music part will be come from the Ori and the blind forest. For example the final escape in the ori and the blind forest, the music and the sound effect give players a feeling of nervous and exciting. Although we could not provide the art style in this game, Ambedo will provide an excellent feeling in background music and sound.
 
 **Hollow Knight**
+
 Hollow Knight is a Metroidvania video game developed and published by Team Cherry. This game is famous as good design in characters and smooth boss fights. In Ambedo, every characters will have their own story and its own art style which is the same as Hollow knight. In Ambedo we also provide two kinds of boss fights, one is escaping from the boss attacks, which is more like Celeste and Ori and the blind forest. The other is to kill the boss. For the kill part, Ambedo will recreate the player experience in hollow knight. The smooth attack style and the concrete jump movement will be embedded in the Ambedo. 
 
 
