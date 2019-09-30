@@ -70,9 +70,9 @@ The target audience for this game will be all-level gamers looking for a nice li
 
 ### **Game Genre**
 
-Ambedo is a 2D Puzzle/Combat Platformer.
+Ambedo is a 2D Puzzle/Combat platformer.
 
-### **Similar Games**
+### **Simillar Games**
 
 **Undertale**
 
@@ -84,7 +84,18 @@ Another inspiration for Ambedo is a game produced by Tarsier Studios. In Little 
 
 **Limbo**
 
-Limbo is another amazing 2D side-scrolling puzzle platformer made by Studio Playhead where the player plays a boy that must trek through dangerous environments in search of his lost sister. The atmosphere and art style is very eerie and the presentation overall is very melancholic, dark and gloomy. As the character in Limbo is also helpless and can only manipulate the environment around him to survive, we also wanted to feature that as an aspect in Ambedo, while keeping the presentation to also be very eerie and dark.
+Limbo is another amazing 2D side-scrolling puzzle platformer made by Studio Playhead where the player plays a boy that must trek through dangerous environments in search of his lost sister. The atmosphere and art style is very eerie and the presentation overall is very melancholic, dark and gloomy. As the character in Limbo is also helpless and can only manipulate the environment around him to survive, we also wanted to feature that as an aspect in Ambedo, while keeping the presentation to also be very eerie and dark. For the puzzle in the Limbo, player using the blocks which could be interested to destroy the enemies, or escape from the enemies, Ambedo’s boss fight will be designed by his style. Players could use everything which could be interested in the environment to beat or stun the enemy.
+
+**Celeste**
+
+Celeste is a platforming video game by Canadian video game developers Matt Thorson and Noel Berry, with art of the Brazilian Studio MiniBoss. In Celeste, players become a climber and using only jumping movement to complete the battle, or escaping from boss. The level design and the smooth player movement in this game is very impressive. And the most important thing is the art style from this game. Ambedo’s art style will be designed based on pixel art style close to Celeste. The player movement will be based on the design in Celeste. For example, the wind and water in this game and also the background environment filled with blocks and dark style in the chapter 4, this kind of design we will redesigned and recreated in Ambedo. 
+
+**Ori and the blind forest**
+
+Ori and the Blind Forest is a platform-adventure Metroidvania video game developed by Moon Studios and published by Microsoft Studios. This game used a great atmosphere of background art style and an ancient background music and sound effect. Although the player movement is not smooth and clear in this game, Ambedo’s music part will be come from the Ori and the blind forest. For example the final escape in the ori and the blind forest, the music and the sound effect give players a feeling of nervous and exciting. Although we could not provide the art style in this game, Ambedo will provide an excellent feeling in background music and sound.
+
+**Hollow Knight**
+Hollow Knight is a Metroidvania video game developed and published by Team Cherry. This game is famous as good design in characters and smooth boss fights. In Ambedo, every characters will have their own story and its own art style which is the same as Hollow knight. In Ambedo we also provide two kinds of boss fights, one is escaping from the boss attacks, which is more like Celeste and Ori and the blind forest. The other is to kill the boss. For the kill part, Ambedo will recreate the player experience in hollow knight. The smooth attack style and the concrete jump movement will be embedded in the Ambedo. 
 
 
 ## **Unique Game Features**
