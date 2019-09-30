@@ -11,10 +11,15 @@ Ultimately, the player may combat or flee enemies, which contributes to the sani
 The player has one main goal: survive and return to their family. The player will control the young ghost and choose between solving combat puzzles, or platforming puzzles. Both styles of play will feature their own respective sets of challenges and skills. 
 
 ### **Win/Loss Conditions**
-The game completes when the player returns the young ghost to their family. They achieve completion by successfully completing each level, each ending with a boss. Throughout each level, there will be checkpoints for the player to respawn when losing level challenges and dying. 
+The game completes when the player returns the young ghost to their family. They achieve completion by successfully completing each level, each ending with a boss. For any given level, it is possible for the player to die and revert back to a previous checkpoint. We are not going to have a life counter, nor are we going to have a "game over" screen; when the player dies, their punishment will be to lose level progress by reverting back to a specific checkpoint. If it's during the boss fight, they will have to restart the fight from the beginning. 
 
-For any given level, the player is challenged by combat, and platforming mechanics. Failing challenges for each of these mechanics can result in damage or death. Combat consequences include proximity damage from hostile ghosts, and platforming consequences include fall and environment damage.
+The player can die in one of three ways:
+1. Being attacked by enemies for a sufficient amount of damage
+2. Physically remaining in a lit area for a specified amount of time
+     -Lit areas will be clearly identifiable to the player
+3. Falling into a bottomless pit (instant kill)
 
+The player will have a set amount of health that slowly regenerates for a while after taking damage. Instead of GUI elements, the player will have visual/audio cues as to how much damage they've taken, such as increasingly muffled sound effects, screen distortion, and zooming the camera closer to the player. These effects will fade as the player regains health before returning to normal.
 
 	
 ### Context (Background Story)
