@@ -3,7 +3,7 @@ Unity Development
 Game: Ambedo
 
 Alexander Pattison - 001403728  
-Corey Szeto -  
+Jiaan Zhang - 400006216
 Thomas Dykstra -  
 Zhiwen Yang -  
   
