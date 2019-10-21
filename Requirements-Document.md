@@ -9,7 +9,7 @@ Alexander Pattison - 001403728
 
 Corey Szeto -  400025728
 
-Zhiwen Yang -  
+Zhiwen Yang -  400023048
 
 Jiaan Zhang - 400006216  
 
@@ -171,15 +171,39 @@ Another platformer where the player plays a little girl who must survive in a wo
 | 43   | Load title screen  | Player 1 | Game Status(IN), Menu display boolean (OUT) |
 
 
-
-
-
-
 ### Individual Product Use Cases
+
+| PUC No. 1     | Event: Move Camera |
+|:-------------:|:---------------------------------------------------------------:|
+| Trigger       | Player moves and the camera follows.|
+| Preconditions | Game is in playable mode. |
+| Procedure     | 1. Player moves. |
+| Outcome       | Camera will pan to the 2D vector x,y position of the character. |
+
+| PUC No. 2     | Event: Move Player |
+|:-------------:|:---------------------------------------------------------------:|
+| Trigger       | Key Input of binded keys for movement.|
+| Preconditions | Game status is in play mode and player is in-game inside the map.|
+| Procedure     | 1. Game status is in play mode. 2. Player presses an arrow key. |
+| Outcome       | Player Position (2D Vector x,y) will move in the designated direction for the duration the key is held.|
+
+| PUC No. 7     | Event: Unpause Game |
+|:-------------:|:---------------------------------------------------------------:|
+| Trigger       | Player presses escape key to return back to the game. |
+| Preconditions | Game Status must be in pause mode. |
+| Procedure     | 1. Player presses Escape key. |
+| Outcome       | Game status will return back to play mode and the player will exit the options menu. |
+
+| PUC NO. 11    | Event: Kill Enemy |
+|:-------------:|:---------------------------------------------------------------:|
+| Trigger       | Player attack contacts enemy and enemy takes damage bringing it to below zero. |
+| Preconditions | Enemy is alive and its health is above zero. |
+| Procedure     | 1. Player presses attack button 2. Attack hits enemy |
+| Outcome       | Enemy health falls to zero and dies. The enemy death animation is played and is removed off of the screen and its death is saved to the save file. |
+
 
 
 ## Functional Requirements
-
 
 ## Look and Feel Requirements
 ### Appearance Requirements
