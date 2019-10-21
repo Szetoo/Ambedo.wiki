@@ -178,13 +178,13 @@ Another platformer where the player plays a little girl who must survive in a wo
 | Trigger       | Player moves and the camera follows.|
 | Preconditions | Game is in playable mode. |
 | Procedure     | 1. Player moves. |
-| Outcome       | Camera will pan to the 2D vector x,y position of the character. |
+| Outcome       | Camera will pan to the 2D vector x,y position of the character.                             |
 
 | PUC No. 2     | Event: Move Player |
 |:-------------:|:---------------------------------------------------------------:|
 | Trigger       | Key Input of binded keys for movement.|
 | Preconditions | Game status is in play mode and player is in-game inside the map.|
-| Procedure     | 1. Game status is in play mode. 2. Player presses an arrow key. |
+| Procedure     | 1. Game status is in play mode. <br /> 2. Player presses an arrow key. |
 | Outcome       | Player Position (2D Vector x,y) will move in the designated direction for the duration the key is held.|
 
 | PUC No. 7     | Event: Unpause Game |
@@ -198,7 +198,7 @@ Another platformer where the player plays a little girl who must survive in a wo
 |:-------------:|:---------------------------------------------------------------:|
 | Trigger       | Player attack contacts enemy and enemy takes damage bringing it to below zero. |
 | Preconditions | Enemy is alive and its health is above zero. |
-| Procedure     | 1. Player presses attack button 2. Attack hits enemy |
+| Procedure     | 1. Player presses attack button <br /> 2. Attack hits enemy |
 | Outcome       | Enemy health falls to zero and dies. The enemy death animation is played and is removed off of the screen and its death is saved to the save file. |
 
 
