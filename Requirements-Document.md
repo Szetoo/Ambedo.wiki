@@ -201,6 +201,27 @@ Another platformer where the player plays a little girl who must survive in a wo
 | Procedure     | 1. Player presses attack button <br /> 2. Attack hits enemy |
 | Outcome       | Enemy health falls to zero and dies. The enemy death animation is played and is removed off of the screen and its death is saved to the save file. |
 
+| PUC NO. 16    | Event: Player Respawns |
+|:-------------:|---------------------------------------------------------------|
+| Trigger       | Player dies and Player Respawn is triggered. |
+| Preconditions | Game status must be in play mode and player respawn must have been triggered by player death. Save file must have the most recent checkpoint. |
+| Procedure     | 1. Player dies. <br /> 2. Player respawn is triggered.|
+| Outcome       | Player respawns at most recent checkpoint. Player position is moved to the x,y of the checkpoint. |
+
+| PUC NO. 20   | Event: Pick up Object |
+|:-------------:|---------------------------------------------------------------|
+| Trigger       | Player press interaction key and the player is nearby an object that can be picked up. |
+| Preconditions |Game status is in play mode. Object can be picked up. Player position is near to the object position. |
+| Procedure     | 1. Player move near to the object position.<br /> 2. Player hold the interaction key to hold the object|
+| Outcome       | Player model will have object in hand and the player model will have isHolding to true. |
+
+| PUC NO. 25   | Event: Exit Cutscene |
+|:-------------:|---------------------------------------------------------------|
+| Trigger       | Cutscene ends |
+| Preconditions | Game status is in cutscene mode and cutscene is playing. |
+| Procedure     | 1. Cutscene plays until the end |
+| Outcome       | Cutscene ends and game status returns to game mode.  |
+
 
 
 ## Functional Requirements
