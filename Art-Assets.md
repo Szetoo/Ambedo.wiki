@@ -17,10 +17,10 @@ The **Environments** folder will contain drawings and images that will act as co
 
 ## Asset Sources:
 Various Sound Effects:
-https://assetstore.unity.com/packages/audio/sound-fx/free-sound-effects-pack-155776
-https://assetstore.unity.com/packages/audio/sound-fx/horror-elements-112021
-https://assetstore.unity.com/packages/audio/sound-fx/horror-sfx-32834
-https://assetstore.unity.com/packages/audio/sound-fx/footstep-snow-and-grass-90678
-BossRat: https://forums.rpgmakerweb.com/index.php?threads/materials-by-haydeos.47400/
-Rat: https://opengameart.org/content/animated-rat-and-bat
-Slime: https://kvsr.itch.io/slime-character
+https://assetstore.unity.com/packages/audio/sound-fx/free-sound-effects-pack-155776  
+https://assetstore.unity.com/packages/audio/sound-fx/horror-elements-112021  
+https://assetstore.unity.com/packages/audio/sound-fx/horror-sfx-32834  
+https://assetstore.unity.com/packages/audio/sound-fx/footstep-snow-and-grass-90678  
+BossRat: https://forums.rpgmakerweb.com/index.php?threads/materials-by-haydeos.47400/  
+Rat: https://opengameart.org/content/animated-rat-and-bat  
+Slime: https://kvsr.itch.io/slime-character  
