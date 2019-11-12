@@ -4,7 +4,6 @@ The **Sprites** folder contains sprites and animations that we intend to use in 
 * _Bosses_ contains sprites for the boss enemies.
 * _Effects_ contains animations for various visual effects.
 * _Enemies_ contains sprites for the enemies we intend to use in the game.
-* _Items_ contains the sword for the main character and the boss drop key items.
 * _Environment_ contains sprites and images that will act as objects and/or obstacles in-game.
 * _Items_ contains sprites for items that can be picked up by the player
 * _Menu_ contains sprites and designs for our menu objects and general layouts.
