@@ -21,3 +21,6 @@ https://assetstore.unity.com/packages/audio/sound-fx/free-sound-effects-pack-155
 https://assetstore.unity.com/packages/audio/sound-fx/horror-elements-112021
 https://assetstore.unity.com/packages/audio/sound-fx/horror-sfx-32834
 https://assetstore.unity.com/packages/audio/sound-fx/footstep-snow-and-grass-90678
+BossRat: https://forums.rpgmakerweb.com/index.php?threads/materials-by-haydeos.47400/
+Rat: https://opengameart.org/content/animated-rat-and-bat
+Slime: https://kvsr.itch.io/slime-character
