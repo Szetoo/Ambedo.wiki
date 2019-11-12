@@ -31,7 +31,7 @@ Slime: https://kvsr.itch.io/slime-character
 Sword: https://opengameart.org/content/sword-sprites
 Level 1 Dark Forest asset
 https://assetstore.unity.com/packages/2d/environments/pixel-dark-forest-136825
-Level 2 Abandoned Factory asset 
+Level 2 Abandoned Factory asset
 https://assetstore.unity.com/packages/2d/environments/factory-platformer-games-sprites-109732
 https://opengameart.org/content/factory-tileset
 Level 3 Sewer level asset
