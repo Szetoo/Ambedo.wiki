@@ -18,7 +18,7 @@ https://www.purple-planet.com/creepy - (Source for Background Music)
 
 The **Environments** folder will contain drawings and images that will act as concept art. It is higly unlikely that these images will be properly used in-game, but are important to have because we want to show our plans for the levels and use it as a framework to make more assets.
 
-## Asset Sources:
+## External Asset Sources:
 Various Sound Effects:
 https://assetstore.unity.com/packages/audio/sound-fx/free-sound-effects-pack-155776  
 https://assetstore.unity.com/packages/audio/sound-fx/horror-elements-112021  
@@ -27,3 +27,4 @@ https://assetstore.unity.com/packages/audio/sound-fx/footstep-snow-and-grass-906
 BossRat: https://forums.rpgmakerweb.com/index.php?threads/materials-by-haydeos.47400/  
 Rat: https://opengameart.org/content/animated-rat-and-bat  
 Slime: https://kvsr.itch.io/slime-character  
+Sword: https://opengameart.org/content/sword-sprites
