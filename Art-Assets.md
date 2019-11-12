@@ -25,7 +25,9 @@ https://assetstore.unity.com/packages/audio/sound-fx/horror-sfx-32834
 https://assetstore.unity.com/packages/audio/sound-fx/footstep-snow-and-grass-90678  
 Level1 Spider & bat & boss sound effect:  https://freesound.org/    
 Level1 Background music: https://www.fesliyanstudios.com/royalty-free-music/downloads-c/scary-horror-music/     
-BossRat: https://forums.rpgmakerweb.com/index.php?threads/materials-by-haydeos.47400/    
+BossRat: https://forums.rpgmakerweb.com/index.php?threads/materials-by-haydeos.47400/ 
+RatBoss_Attack_FallingRock: https://opengameart.org/content/falling-rock   
+BossRat_ThrowRock: https://opengameart.org/content/swishes-sound-pack
 Rat: https://opengameart.org/content/animated-rat-and-bat  
 Slime: https://kvsr.itch.io/slime-character  
 Sword: https://opengameart.org/content/sword-sprites<br/>
