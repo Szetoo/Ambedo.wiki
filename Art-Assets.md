@@ -12,6 +12,7 @@ The **Sprites** folder contains sprites and animations that we intend to use in 
 The **Audio** folder contains any audio files that will be used in-game. There are two sub-folders, as follows:
 * _Effects_ contains short audio clips to be used as sound effects. 
 * _Music_ contains audio that will be used as background music
+https://www.purple-planet.com/creepy - (Source for Background Music)
 
 The **Environments** folder will contain drawings and images that will act as concept art. It is higly unlikely that these images will be properly used in-game, but are important to have because we want to show our plans for the levels and use it as a framework to make more assets.
 
