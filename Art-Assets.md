@@ -1,13 +1,14 @@
 The following document will outline all folders in the Ambedo repository that contain useful assets, as well as how they intend to be used in the final game.
 
 The **Sprites** folder contains sprites and animations that we intend to use in the final game. There are several subfolders for organization. They are as follows:
-* _Bosses_ contains sprites for the boss enemies
-* _Effects_ contains animations for various visual effects
-* _Enemies_ contains sprites for the enemies we intend to use in the game
-* _Environment_ contains sprites and images that will act as objects and/or obstacles in-game
+* _Bosses_ contains sprites for the boss enemies.
+* _Effects_ contains animations for various visual effects.
+* _Enemies_ contains sprites for the enemies we intend to use in the game.
+* _Items_ contains the sword for the main character and the boss drop key items.
+* _Environment_ contains sprites and images that will act as objects and/or obstacles in-game.
 * _Menu_ contains sprites and designs for our menu objects and general layouts.
-* _NPCs_ contains sprites for all non-player characters
-* _Player Sprites_ contains sprites for the player character
+* _NPCs_ contains sprites for all non-player characters.
+* _Player Sprites_ contains sprites for the player character.
 
 The **Audio** folder contains any audio files that will be used in-game. There are two sub-folders, as follows:
 * _Effects_ contains short audio clips to be used as sound effects. 
