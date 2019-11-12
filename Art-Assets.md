@@ -29,3 +29,17 @@ BossRat: https://forums.rpgmakerweb.com/index.php?threads/materials-by-haydeos.4
 Rat: https://opengameart.org/content/animated-rat-and-bat  
 Slime: https://kvsr.itch.io/slime-character  
 Sword: https://opengameart.org/content/sword-sprites
+Level 1 Dark Forest asset
+https://assetstore.unity.com/packages/2d/environments/pixel-dark-forest-136825
+Level 2 Abandoned Factory asset 
+https://assetstore.unity.com/packages/2d/environments/factory-platformer-games-sprites-109732
+https://opengameart.org/content/factory-tileset
+Level 3 Sewer level asset
+https://assetstore.unity.com/packages/2d/environments/2d-pixel-underground-97431
+https://opengameart.org/content/sewer-tileset
+Level 4 Desert level asset
+https://assetstore.unity.com/packages/2d/environments/2d-pixel-desert-tile-96897
+https://opengameart.org/content/free-desert-platformer-tileset
+Level 5 Tunnel level asset (part of dark forest castle asset)
+https://assetstore.unity.com/packages/2d/environments/pixel-dark-forest-136825
+
