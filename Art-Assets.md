@@ -29,17 +29,17 @@ BossRat: https://forums.rpgmakerweb.com/index.php?threads/materials-by-haydeos.4
 Rat: https://opengameart.org/content/animated-rat-and-bat  
 Slime: https://kvsr.itch.io/slime-character  
 Sword: https://opengameart.org/content/sword-sprites
-Level 1 Dark Forest asset
-https://assetstore.unity.com/packages/2d/environments/pixel-dark-forest-136825
-Level 2 Abandoned Factory asset
-https://assetstore.unity.com/packages/2d/environments/factory-platformer-games-sprites-109732
-https://opengameart.org/content/factory-tileset
-Level 3 Sewer level asset
-https://assetstore.unity.com/packages/2d/environments/2d-pixel-underground-97431
-https://opengameart.org/content/sewer-tileset
-Level 4 Desert level asset
-https://assetstore.unity.com/packages/2d/environments/2d-pixel-desert-tile-96897
-https://opengameart.org/content/free-desert-platformer-tileset
-Level 5 Tunnel level asset (part of dark forest castle asset)
+Level 1 Dark Forest asset<br/>
+https://assetstore.unity.com/packages/2d/environments/pixel-dark-forest-136825<br/>
+Level 2 Abandoned Factory asset<br/>
+https://assetstore.unity.com/packages/2d/environments/factory-platformer-games-sprites-109732<br/>
+https://opengameart.org/content/factory-tileset<br/>
+Level 3 Sewer level asset<br/>
+https://assetstore.unity.com/packages/2d/environments/2d-pixel-underground-97431<br/>
+https://opengameart.org/content/sewer-tileset<br/>
+Level 4 Desert level asset<br/>
+https://assetstore.unity.com/packages/2d/environments/2d-pixel-desert-tile-96897<br/>
+https://opengameart.org/content/free-desert-platformer-tileset<br/>
+Level 5 Tunnel level asset (part of dark forest castle asset)<br/>
 https://assetstore.unity.com/packages/2d/environments/pixel-dark-forest-136825
 
