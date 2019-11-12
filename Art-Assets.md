@@ -28,7 +28,7 @@ Level1 Background music: https://www.fesliyanstudios.com/royalty-free-music/down
 BossRat: https://forums.rpgmakerweb.com/index.php?threads/materials-by-haydeos.47400/    
 Rat: https://opengameart.org/content/animated-rat-and-bat  
 Slime: https://kvsr.itch.io/slime-character  
-Sword: https://opengameart.org/content/sword-sprites
+Sword: https://opengameart.org/content/sword-sprites<br/>
 Level 1 Dark Forest asset<br/>
 https://assetstore.unity.com/packages/2d/environments/pixel-dark-forest-136825<br/>
 Level 2 Abandoned Factory asset<br/>
