@@ -39,8 +39,8 @@
 | 29   | EnemyRestTest  | Enemy Test|
 | 30   | EnemyMovetoPlayerTest | Enemy Test|
 | 31   | TestEnemyStartsWithCorrectHp | Enemy Test|
-| 32   | enemy_Healing_Check | Enemy Test|
-| 33   | enemy_Receive_Damage_Check| Enemy Test |
+| 32   | EnemyHealingCheck | Enemy Test|
+| 33   | EnemyReceiveDamageCheck| Enemy Test |
 
 
 
