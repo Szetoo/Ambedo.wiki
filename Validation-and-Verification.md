@@ -33,8 +33,9 @@
 | 21   | TestCanPickUpIfWithinMaxDistance   | Player Tests | 
 | 22   | TestPickedUpItem  | Player Tests | 
 | 23   | TestDroppedItem  | Player Tests | 
-| 24   |CheckPlayerMovement
-CheckPlayerSpeed  | Player Tests | 
+| 25   | CheckPlayerMovement | Player Tests | 
+| 26   | CheckPlayerSpeed | Player Tests | 
+
 
 
 
