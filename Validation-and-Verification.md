@@ -34,6 +34,13 @@
 | 23   | TestDroppedItem  | Player Tests | 
 | 25   | CheckPlayerMovement | Player Tests | 
 | 26   | CheckPlayerSpeed | Player Tests | 
+| 27   | CheckPlayerNerbyTrue | Enemy Test|
+| 28   | CheckPlayerNerbyFalse| Enemy Test|
+| 29   | EnemyRestTest  | Enemy Test|
+| 30   | EnemyMovetoPlayerTest | Enemy Test|
+| 31   | TestEnemyStartsWithCorrectHp | Enemy Test|
+| 32   | enemy_Healing_Check | Enemy Test|
+| 33   | enemy_Receive_Damage_Check| Enemy Test |
 
 
 
