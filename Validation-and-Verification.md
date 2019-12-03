@@ -41,6 +41,13 @@
 | 31   | TestEnemyStartsWithCorrectHp | Enemy Test|
 | 32   | EnemyHealingCheck | Enemy Test|
 | 33   | EnemyReceiveDamageCheck| Enemy Test |
+| 34   | PlayerCouldNotDestroyWall| Game Controller Test |
+| 35   | PlayerDestroyWall| Game Controller Test |
+| 36   | PlayerNotTouchDeathZone| Game Controller Test |
+| 37   | PlayerTouchDeathZone| Game Controller Test |
+| 38   | RockEventNotBeenActivated| Game Controller Test |
+| 39   | RockEventTriggered| Game Controller Test |
+| 40   | RockEventDetroyPlayerObject| Game Controller Test |
 
 
 
