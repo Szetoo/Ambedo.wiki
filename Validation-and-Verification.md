@@ -388,60 +388,60 @@ Results (Pass/Fail):
 
 Test Number: 26
 
-Test Author:
+Test Author: Tim Zhang
 
 Test Name: CheckPlayerNerbyTrue
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 34
 
-Justification:
+Justification: Check the result if the player is inside the Zone
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 27
 
-Test Author:
+Test Author: Tim Zhang
 
 Test Name: CheckPlayerNerbyFalse
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 34
 
-Justification:
+Justification: Check the result if the player is not inside the Zone
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 28
 
-Test Author:
+Test Author: Tim Zhang
 
 Test Name: EnemyRestTest
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 34
 
-Justification:
+Justification: Check initial state of the enemy.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 29
 
-Test Author:
+Test Author: Tim Zhang
 
-Test Name: EnemyMovetoPlayerTest
+Test Name: EnemyMovetoPlayerTest 
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 34
 
-Justification:
+Justification: Check the enemy's movement once the player is close-by. 
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
