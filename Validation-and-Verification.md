@@ -448,45 +448,45 @@ Results (Pass/Fail):
 
 Test Number: 30
 
-Test Author:
+Test Author: Tim Zhang
 
 Test Name: TestEnemyStartsWithCorrectHp
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 13
 
-Justification:
+Justification: Test Enemy's initial health.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 31
 
-Test Author:
+Test Author: Tim Zhang
 
 Test Name: EnemyHealingCheck
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 32
 
-Justification:
+Justification: Test the healing effect which will increase the health of the enemy
 
-Results (Pass/Fail):
+Results (Pass/Fail):  Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 32
 
-Test Author:
+Test Author: Tim Zhang
 
 Test Name: EnemyReceiveDamageCheck
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 13
 
-Justification:
+Justification: Test the health decrease once the enemy receive the damage
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
