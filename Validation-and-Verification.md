@@ -5,7 +5,9 @@
 ## **Run Instructions**
 
 ### thomas_testing
-Start by pulling the branch. All of the test cases written reside in a single testing suite. You should be able to use Unity's built-in testing environment to run all of these test cases simultaneously. 
+Start by pulling the branch. Note that while the prefabs exist in this branch, for some inexplicable reason, the only script files that I could push to the repo were the .meta files of the scripts. This means two things. One, you must move all of the files in the thomas_testing branch into a valid Unity project (probably master) and set up the Unity testing again. Two, the prefabs that I WAS able to make require several of the scripts which are now likely missing, so there will be errors on that as well. As an aside, I desperately wish that I could fix these git issues, but I was unable to. If need be, I can prove it works on my machine, because I recognize that the amount of setup to run this test file borders on insanity. 
+
+All of the test cases written reside in a single testing suite.
 
 ### testing
 
@@ -210,9 +212,9 @@ Test Author:
 
 Test Name: TestPlayerStartsWithCorrectHp
 
-Requirements Satisfied: PUC28, PUC29, PUC30
+Requirements Satisfied: 
 
-Justification: Test that the player's starting HP is equal to its max HP
+Justification:
 
 Results (Pass/Fail):
 
@@ -225,9 +227,9 @@ Test Author:
 
 Test Name: TestPlayerHealthCheckInvincibility
 
-Requirements Satisfied: PUC28, PUC29, PUC30
+Requirements Satisfied:
 
-Justification: Test that the player's invincibility frames are correct, and that it doesn't take damage while active
+Justification: 
 
 Results (Pass/Fail):
 
@@ -240,9 +242,9 @@ Test Author:
 
 Test Name: TestPlayerHealthCheckTakesDamage
 
-Requirements Satisfied: PUC28, PUC29 
+Requirements Satisfied:
 
-Justification: Test to see if the player is actually able to take damage
+Justification: 
 
 Results (Pass/Fail):
 
@@ -255,9 +257,9 @@ Test Author:
 
 Test Name: TestPlayerHealthCheckHealthRegen
 
-Requirements Satisfied: PUC30
+Requirements Satisfied: 
 
-Justification: After a while, the player's health should recover to be equal to its max health
+Justification:
 
 Results (Pass/Fail):
 
@@ -270,9 +272,9 @@ Test Author:
 
 Test Name: TestPlayerDies
 
-Requirements Satisfied: PUC15
+Requirements Satisfied:
 
-Justification: Test that the player gets destroyed once its health reaches 0.
+Justification:
 
 Results (Pass/Fail):
 
@@ -644,9 +646,9 @@ Test Author: Thomas
 
 Test Name: TestPlayerMovementCheckFalling
 
-Requirements Satisfied:
+Requirements Satisfied: PUC2
 
-Justification:
+Justification: Ensures that the player falls correctly, i.e. is subject to the correct physics
 
 Results (Pass/Fail): Pass
 
@@ -658,11 +660,11 @@ Test Author: Thomas
 
 Test Name: TestPlayerMovementCheckMovementLeft
 
-Requirements Satisfied:
+Requirements Satisfied: PUC2
 
-Justification:
+Justification: Ensures that the player can move left correctly
 
-Results (Pass/Fail): Fail
+Results (Pass/Fail): Fail (Test Case Error)
 
 ----------------------------------------------------------------------------------------------------------
 
@@ -672,11 +674,11 @@ Test Author: Thomas
 
 Test Name: TestPlayerMovementCheckMovementRight
 
-Requirements Satisfied: PUC1
+Requirements Satisfied: PUC2
 
-Justification:
+Justification: Ensures that the player can move right correctly
 
-Results (Pass/Fail): Fail
+Results (Pass/Fail): Fail (Test Case Error)
 
 ----------------------------------------------------------------------------------------------------------
 
@@ -686,9 +688,9 @@ Test Author: Thomas
 
 Test Name: TestPlayerMovementCheckShortJump
 
-Requirements Satisfied:
+Requirements Satisfied: PUC3
 
-Justification:
+Justification: Ensure that the player is able to perform a short jump (single frame jump input)
 
 Results (Pass/Fail): Pass
 
@@ -700,7 +702,7 @@ Test Author: Thomas
 
 Test Name: TestPlayerMovementCheckTallJump
 
-Requirements Satisfied:
+Requirements Satisfied: Ensure that the player is able to perform a tall jump (holding down jump input), and that this jump is higher than the short jump
 
 Justification:
 
@@ -714,8 +716,8 @@ Test Author: Thomas
 
 Test Name: TestPlayerMovementCheckAttack
 
-Requirements Satisfied:
+Requirements Satisfied: PUC5
 
-Justification:
+Justification: Ensures that, when the player attacks, a hitbox is properly created.
 
-Results (Pass/Fail): Fail (Although it probably shouldn't be based on the error message)
+Results (Pass/Fail): Fail (Test Case Error)
