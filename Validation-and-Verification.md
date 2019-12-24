@@ -208,180 +208,180 @@ Results (Pass/Fail): Fail (Possibly due to error via player not attacking correc
 
 Test Number: 14
 
-Test Author: 
+Test Author: Corey 
 
 Test Name: TestPlayerStartsWithCorrectHp
 
-Requirements Satisfied: 
+Requirements Satisfied: PUC 16
 
-Justification:
+Justification: Test to ensure that player begins with correct hp on load and on respawn.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass 
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 15
 
-Test Author: 
+Test Author: Corey
 
 Test Name: TestPlayerHealthCheckInvincibility
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 29
 
-Justification: 
+Justification: Test to ensure that player is invincible for invincibility duration after taking damage from an enemy.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 16
 
-Test Author: 
+Test Author: Corey
 
 Test Name: TestPlayerHealthCheckTakesDamage
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 29
 
-Justification: 
+Justification: Test to ensure that the player takes the correct amount of damage after being hit by an enemy.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 17
 
-Test Author: 
+Test Author: Corey
 
 Test Name: TestPlayerHealthCheckHealthRegen
 
-Requirements Satisfied: 
+Requirements Satisfied: PUC 30
 
-Justification:
+Justification: Test to ensure that the player does in fact heal after taking damage.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 18
 
-Test Author: 
+Test Author: Corey
 
 Test Name: TestPlayerDies
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 15
 
-Justification:
+Justification: Test to ensure that the player dies once health reaches zero.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 19
 
-Test Author:
+Test Author: Corey
 
 Test Name: PlayerStartsNotWielding
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 20
 
-Justification:
+Justification: Test to ensure that the player does not begin the game wielding a weapon.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 20
 
-Test Author:
+Test Author: Corey
 
 Test Name: TestCannotPickUpIfTooFar
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 20
 
-Justification:
+Justification: Test to ensure that the player can only pick up an object if they are close enough.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 
 ----------------------------------------------------------------------------------------------------------
 
 Test Number: 21
 
-Test Author:
+Test Author: Corey
 
 Test Name: TestCanPickUpIfWithinMaxDistance
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 20
 
-Justification:
+Justification: Test to ensure that the player can pick up an object if they press interact and are within max distance.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 22
 
-Test Author:
+Test Author: Corey
 
 Test Name: TestPickedUpItem
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 20
 
-Justification:
+Justification: Test to ensure that if a pickup was registered that the item was in fact picked up by the player.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 23
 
-Test Author:
+Test Author: Corey
 
 Test Name: TestDroppedItem
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 21
 
-Justification:
+Justification: Test to ensure that the item after being picked up can be dropped and is in fact dropped.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 24
 
-Test Author:
+Test Author: Thomas
 
 Test Name: CheckPlayerMovement
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 2
 
-Justification:
+Justification: Test to see if player is moving properly according to inputs.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 25
 
-Test Author:
+Test Author: Thomas
 
 Test Name: CheckPlayerSpeed
 
-Requirements Satisfied:
+Requirements Satisfied: PUC 2
 
-Justification:
+Justification: Test to see if player moves at correct assigned speed.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
