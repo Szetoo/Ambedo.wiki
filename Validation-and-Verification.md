@@ -11,273 +11,711 @@ Start by pulling the branch. All of the test cases written reside in a single te
 
 ## Test Cases
 
-Test Number:
+Test Number: 1
+
+Test Author: Thomas
+
 Test Name: TestSaveCheckRespawnPosition
-Requirements Satisfied:
-Justification:
-Results (Pass/Fail):
 
-Test Number:
+Requirements Satisfied: PUC16
+
+Justification: When saving the game, want to make sure the player's spawn position upon reloading is correct.
+
+Results (Pass/Fail): Pass
+
+----------------------------------------------------------------------------------------------------------
+
+Test Number: 2
+
+Test Author: Thomas
+
 Test Name: TestSaveCheckSaveFileNotNull
-Requirements Satisfied:
-Justification:
-Results (Pass/Fail):
 
-Test Number:
+Requirements Satisfied: PUC40
+
+Justification: Want to make sure the save file is actually created.
+
+Results (Pass/Fail): Pass
+
+----------------------------------------------------------------------------------------------------------
+
+Test Number: 3
+
+Test Author: Thomas
+
 Test Name: TestCheckpointControllerCheckEnabledIsTrue
-Requirements Satisfied:
-Justification:
-Results (Pass/Fail):
 
-Test Number:
+Requirements Satisfied: PUC17
+
+Justification: Check that the checkpoints are enabled upon instantiation.
+
+Results (Pass/Fail): Pass
+
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 4
+
+Test Author: Thomas
+
 Test Name: TestCheckPointControllerCheckPlayerInteractsWithSavePoint
-Requirements Satisfied:
-Justification:
-Results (Pass/Fail):
 
-Test Number:
+Requirements Satisfied: PUC17
+
+Justification: Check that the player can properly interact with the save point.
+
+Results (Pass/Fail): Pass
+
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 5
+
+Test Author: Thomas
+
 Test Name: TestCheckPointControllerCheckSavePositionIsCorrect
-Requirements Satisfied:
-Justification:
-Results (Pass/Fail):
 
-Test Number:
+Requirements Satisfied: PUC16, PUC40
+
+Justification: Check that the position in the save file is the same as the position of the last checkpoint the player visited.
+
+Results (Pass/Fail): Pass
+
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 6
+
+Test Author: Thomas
+
 Test Name: TestCameraControllerCheckRegularBounds
-Requirements Satisfied:
-Justification:
-Results (Pass/Fail):
 
-Test Number:
+Requirements Satisfied: PUC1
+
+Justification: Ensure the camera's bounds are correct upon instatiation
+
+Results (Pass/Fail): Pass
+
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 7
+
+Test Author: Thomas
+
 Test Name: TestCameraControllerCheckDeadZoneBounds
-Requirements Satisfied:
-Justification:
-Results (Pass/Fail):
 
-Test Number:
+Requirements Satisfied: PUC1
+
+Justification: Ensure the camera's dead zone bounds are correct upon instantiation.
+
+Results (Pass/Fail): Pass
+
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 8
+
+Test Author: Thomas
+
 Test Name: TestCameraControllerCheckInitialVelIs0
-Requirements Satisfied:
-Justification:
-Results (Pass/Fail):
 
-Test Number:
+Requirements Satisfied: PUC1
+
+Justification: Ensure that the camera is stationary upon instantiation.
+
+Results (Pass/Fail): Pass
+
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 9
+
+Test Author: Thomas
+
 Test Name: TestCameraControllerCheckPlayerReachingBoundsChangesPosition
-Requirements Satisfied:
-Justification:
-Results (Pass/Fail):
 
-Test Number:
+Requirements Satisfied: PUC1
+
+Justification: Ensure that the camera moves with the player when the player reaches the bounds of the dead zone.
+
+Results (Pass/Fail): Pass
+
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 10
+
+Test Author: Thomas
+
 Test Name: TestBossHealthCheckStartingHealth
-Requirements Satisfied:
-Justification:
-Results (Pass/Fail):
 
-Test Number:
+Requirements Satisfied: PUC12, PUC13
+
+Justification: Want the boss' starting health to be equal to its max health
+
+Results (Pass/Fail): Pass
+
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 11
+
+Test Author: Thomas
+
 Test Name: TestBossHealthCheckInvincibility
-Requirements Satisfied:
-Justification:
-Results (Pass/Fail):
 
-Test Number:
+Requirements Satisfied: PUC12, PUC13
+
+Justification: When the boss takes damage, check that it cannot take another hit during its invincibility frames.
+
+Results (Pass/Fail): Pass
+
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 12
+
+Test Author: Thomas
+
 Test Name: TestBossHealthCheckTakesDamage
-Requirements Satisfied:
-Justification:
-Results (Pass/Fail):
 
-Test Number:
+Requirements Satisfied: PUC12, PUC13
+
+Justification: Test that the boss can actually take damage.
+
+Results (Pass/Fail): Fail (Possibly due to error via player not attacking correctly)
+
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 13
+
+Test Author: Thomas
+
 Test Name: TestBossHealthCheckHealthRegen
-Requirements Satisfied:
-Justification:
-Results (Pass/Fail):
 
-Test Number:
+Requirements Satisfied: PUC12, PUC13
+
+Justification: Test that the boss recovers health after not being damaged for a long time.
+
+Results (Pass/Fail): Fail (Possibly due to error via player not attacking correctly)
+
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 14
+
+Test Author: 
+
 Test Name: TestPlayerStartsWithCorrectHp
-Requirements Satisfied:
-Justification:
+
+Requirements Satisfied: PUC28, PUC29, PUC30
+
+Justification: Test that the player's starting HP is equal to its max HP
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 15
+
+Test Author: 
+
 Test Name: TestPlayerHealthCheckInvincibility
-Requirements Satisfied:
-Justification:
+
+Requirements Satisfied: PUC28, PUC29, PUC30
+
+Justification: Test that the player's invincibility frames are correct, and that it doesn't take damage while active
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 16
+
+Test Author: 
+
 Test Name: TestPlayerHealthCheckTakesDamage
-Requirements Satisfied:
-Justification:
+
+Requirements Satisfied: PUC28, PUC29 
+
+Justification: Test to see if the player is actually able to take damage
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 17
+
+Test Author: 
+
 Test Name: TestPlayerHealthCheckHealthRegen
-Requirements Satisfied:
-Justification:
+
+Requirements Satisfied: PUC30
+
+Justification: After a while, the player's health should recover to be equal to its max health
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 18
+
+Test Author: 
+
 Test Name: TestPlayerDies
-Requirements Satisfied:
-Justification:
+
+Requirements Satisfied: PUC15
+
+Justification: Test that the player gets destroyed once its health reaches 0.
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 19
+
+Test Author:
+
 Test Name: PlayerStartsNotWielding
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 20
+
+Test Author:
+
 Test Name: TestCannotPickUpIfTooFar
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+
+----------------------------------------------------------------------------------------------------------
+
+Test Number: 21
+
+Test Author:
+
 Test Name: TestCanPickUpIfWithinMaxDistance
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 22
+
+Test Author:
+
 Test Name: TestPickedUpItem
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 23
+
+Test Author:
+
 Test Name: TestDroppedItem
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 24
+
+Test Author:
+
 Test Name: CheckPlayerMovement
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 25
+
+Test Author:
+
 Test Name: CheckPlayerSpeed
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 26
+
+Test Author:
+
 Test Name: CheckPlayerNerbyTrue
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 27
+
+Test Author:
+
 Test Name: CheckPlayerNerbyFalse
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 28
+
+Test Author:
+
 Test Name: EnemyRestTest
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 29
+
+Test Author:
+
 Test Name: EnemyMovetoPlayerTest
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 30
+
+Test Author:
+
 Test Name: TestEnemyStartsWithCorrectHp
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 31
+
+Test Author:
+
 Test Name: EnemyHealingCheck
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 32
+
+Test Author:
+
 Test Name: EnemyReceiveDamageCheck
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 33
+
+Test Author:
+
 Test Name: PlayerCouldNotDestroyWall
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 34
+
+Test Author:
+
 Test Name: PlayerDestroyWall
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 35
+
+Test Author:
+
 Test Name: PlayerNotTouchDeathZone
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 36
+
+Test Author:
+
 Test Name: PlayerTouchDeathZone
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 37
+
+Test Author:
+
 Test Name: RockEventNotBeenActivated
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 38
+
+Test Author:
+
 Test Name: RockEventTriggered
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 39
+
+Test Author:
+
 Test Name: RockEventDetroyPlayerObject
+
 Requirements Satisfied:
+
 Justification:
+
 Results (Pass/Fail):
 
-Test Number:
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 40
+
+Test Author: Alex
+
 Test Name: GameToMainMenu
-Requirements Satisfied:
-Justification:
-Results (Pass/Fail):
 
-Test Number:
+Requirements Satisfied:
+
+Justification:
+
+Results (Pass/Fail): Pass
+
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 41
+
+Test Author: Alex
+
 Test Name: MainMenuToGame
+
 Requirements Satisfied:
+
 Justification:
+
+Results (Pass/Fail): Fail
+
+----------------------------------------------------------------------------------------------------------
+
+
+Test Number: 42
+
+Test Author: Thomas
+
+Test Name: TestCameraControllerCheckPlayerMovingInDeadZoneDoesNotAffectPosition
+
+Requirements Satisfied: PUC1
+
+Justification: Having the camera move constantly would be annoying, so we want to make sure the player moving around inside the "dead zone" of the camera doesn't move it.
+
 Results (Pass/Fail):
 
+----------------------------------------------------------------------------------------------------------
 
+Test Number: 43
 
+Test Author: Thomas
 
+Test Name: TestPlayerMovementCheckFalling
 
+Requirements Satisfied:
 
+Justification:
 
+Results (Pass/Fail): Pass
 
+----------------------------------------------------------------------------------------------------------
 
+Test Number: 44
 
+Test Author: Thomas
 
+Test Name: TestPlayerMovementCheckMovementLeft
 
+Requirements Satisfied:
 
+Justification:
 
+Results (Pass/Fail): Fail
 
+----------------------------------------------------------------------------------------------------------
 
+Test Number: 45
 
+Test Author: Thomas
 
+Test Name: TestPlayerMovementCheckMovementRight
 
+Requirements Satisfied: PUC1
 
+Justification:
 
+Results (Pass/Fail): Fail
 
+----------------------------------------------------------------------------------------------------------
 
+Test Number: 46
 
+Test Author: Thomas
 
+Test Name: TestPlayerMovementCheckShortJump
+
+Requirements Satisfied:
+
+Justification:
+
+Results (Pass/Fail): Pass
+
+----------------------------------------------------------------------------------------------------------
+
+Test Number: 47
+
+Test Author: Thomas
+
+Test Name: TestPlayerMovementCheckTallJump
+
+Requirements Satisfied:
+
+Justification:
+
+Results (Pass/Fail): Pass
+
+----------------------------------------------------------------------------------------------------------
+
+Test Number: 48
+
+Test Author: Thomas
+
+Test Name: TestPlayerMovementCheckAttack
+
+Requirements Satisfied:
+
+Justification:
+
+Results (Pass/Fail): Fail (Although it probably shouldn't be based on the error message)
