@@ -1,55 +1,282 @@
-# **Tests can be found on the testing branch**
+# **There are two testing branches where the following test cases are found: testing, and thomas_testing**
 
 ## **Note: For all test cases to run, you must edit project settings and change input by the name of "Fire1" and "Fire2" to "Attack" and "Interact"**
 
-## Tests are found here: Ambedo (UNITY PROJECT)\Assets\Scripts\Tests
+## **Run Instructions**
 
+### thomas_testing
+Start by pulling the branch. All of the test cases written reside in a single testing suite. You should be able to use Unity's built-in testing environment to run all of these test cases simultaneously. 
+
+### testing
 
 ## Test Cases
- 
-| Requirement | Test      | Category |
-|:----|:------------- |:---------------|
-| 1   | TestSaveCheckRespawnPosition | Game Controller Tests |
-| 2   | TestSaveCheckSaveFileNotNull  | Game Controller Tests |
-| 3   | TestCheckpointControllerCheckEnabledIsTrue   | Game Controller Tests |
-| 4   | TestCheckPointControllerCheckPlayerInteractsWithSavePoint  | Game Controller Tests |
-| 5   | TestCheckPointControllerCheckSavePositionIsCorrect   | Game Controller Tests |
-| 6   | TestCameraControllerCheckRegularBounds   | UI Tests / Camera Tests |
-| 7   | TestCameraControllerCheckDeadZoneBounds  | UI Tests / Camera Tests |
-| 8   | TestCameraControllerCheckInitialVelIs0   | UI Tests / Camera Tests |
-| 9   | TestCameraControllerCheckPlayerReachingBoundsChangesPosition   | UI Tests / Camera Tests |
-| 10   | TestBossHealthCheckStartingHealth   | Enemy Tests |
-| 11  | TestBossHealthCheckInvincibility  | Enemy Tests |
-| 12   | TestBossHealthCheckTakesDamage   | Enemy Tests |
-| 13   | TestBossHealthCheckHealthRegen   | Enemy Tests |
-| 14  | TestPlayerStartsWithCorrectHp  | Player Tests | 
-| 15  | TestPlayerHealthCheckInvincibility  | Player Tests | 
-| 16  | TestPlayerHealthCheckTakesDamage   | Damage Tests | 
-| 17  | TestPlayerHealthCheckHealthRegen   | Damage Tests | 
-| 18  | TestPlayerDies   | Player Tests | 
-| 19   | PlayerStartsNotWielding  | Player Tests | 
-| 20   | TestCannotPickUpIfTooFar   | Player Tests | 
-| 21   | TestCanPickUpIfWithinMaxDistance   | Player Tests | 
-| 22   | TestPickedUpItem  | Player Tests | 
-| 23   | TestDroppedItem  | Player Tests | 
-| 25   | CheckPlayerMovement | Player Tests | 
-| 26   | CheckPlayerSpeed | Player Tests | 
-| 27   | CheckPlayerNerbyTrue | Enemy Test|
-| 28   | CheckPlayerNerbyFalse| Enemy Test|
-| 29   | EnemyRestTest  | Enemy Test|
-| 30   | EnemyMovetoPlayerTest | Enemy Test|
-| 31   | TestEnemyStartsWithCorrectHp | Enemy Test|
-| 32   | EnemyHealingCheck | Enemy Test|
-| 33   | EnemyReceiveDamageCheck| Enemy Test |
-| 34   | PlayerCouldNotDestroyWall| Game Controller Test |
-| 35   | PlayerDestroyWall| Game Controller Test |
-| 36   | PlayerNotTouchDeathZone| Game Controller Test |
-| 37   | PlayerTouchDeathZone| Game Controller Test |
-| 38   | RockEventNotBeenActivated| Game Controller Test |
-| 39   | RockEventTriggered| Game Controller Test |
-| 40   | RockEventDetroyPlayerObject| Game Controller Test |
-| 41   | GameToMainMenu | Menu Test |
-| 42   | MainMenuToGame | Menu Test |
+
+Test Number:
+Test Name: TestSaveCheckRespawnPosition
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestSaveCheckSaveFileNotNull
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestCheckpointControllerCheckEnabledIsTrue
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestCheckPointControllerCheckPlayerInteractsWithSavePoint
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestCheckPointControllerCheckSavePositionIsCorrect
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestCameraControllerCheckRegularBounds
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestCameraControllerCheckDeadZoneBounds
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestCameraControllerCheckInitialVelIs0
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestCameraControllerCheckPlayerReachingBoundsChangesPosition
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestBossHealthCheckStartingHealth
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestBossHealthCheckInvincibility
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestBossHealthCheckTakesDamage
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestBossHealthCheckHealthRegen
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestPlayerStartsWithCorrectHp
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestPlayerHealthCheckInvincibility
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestPlayerHealthCheckTakesDamage
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestPlayerHealthCheckHealthRegen
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestPlayerDies
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: PlayerStartsNotWielding
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestCannotPickUpIfTooFar
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestCanPickUpIfWithinMaxDistance
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestPickedUpItem
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestDroppedItem
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: CheckPlayerMovement
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: CheckPlayerSpeed
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: CheckPlayerNerbyTrue
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: CheckPlayerNerbyFalse
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: EnemyRestTest
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: EnemyMovetoPlayerTest
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: TestEnemyStartsWithCorrectHp
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: EnemyHealingCheck
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: EnemyReceiveDamageCheck
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: PlayerCouldNotDestroyWall
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: PlayerDestroyWall
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: PlayerNotTouchDeathZone
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: PlayerTouchDeathZone
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: RockEventNotBeenActivated
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: RockEventTriggered
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: RockEventDetroyPlayerObject
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: GameToMainMenu
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+Test Number:
+Test Name: MainMenuToGame
+Requirements Satisfied:
+Justification:
+Results (Pass/Fail):
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
