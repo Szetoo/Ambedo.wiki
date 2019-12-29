@@ -53,7 +53,27 @@
 
 | Script Name    |Function |
 |:-------------|:---------------------------------------------------------------|
-| Trigger       | Player moves and the camera follows.|
-| Preconditions | Game is in playable mode. |
-| Procedure     | 1. Player moves. |
-| Outcome       | Camera will pan to the 2D vector x,y position of the character.                             |
+| CameraMovement| Main camera script to control camera and ensure player is on screen |
+| CheckPointController     | Checkpoint functionality, calls save function when touched |
+| CursorController      | Player mouse movement and clicks |
+| DeathZoneController  | Kills player when touched |
+| DestroyableObjectController  | Destroys designated object when attacked|
+| EnemyAggroZone  | Logic for aggro zones of enemies|
+| EnemyController  | Generic controller for enemy movement|
+| EnemyHealthController  | Logic for enemy health damage and healing|
+| Game  | Game Controller|
+| LoadScene  | Scene Switcher |
+| PickUpByPlayer  | Logic for objects that can be picked up by player |
+| PlayerHealthController  | Logic for player health amount, damage taken, invincibility and healing |
+| PlayerMovementController  | Script for player movements, interactions and attacks|
+| RockController  | Logic for triggering rock events|
+| Save  | Class that defines the save file|
+| UIManager | Controls the canvas for menus |
+| PlayerInteractionController | Logic for interactions with world obstacles (i.e. light) |
+| BossHealthController  | Logic for boss health damage and healing |
+| BossController  | Generic controller for boss movement |
+| CutsceneManager | Manages cutscene starts and exits|
+| Spider | Enemy Script|
+| SwampMonster | Enemy Script|
+| GhostBoss | Boss Script|
+| OptionsManager | Game Settings Controller
