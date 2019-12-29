@@ -76,4 +76,8 @@
 | Spider | Enemy Script|
 | SwampMonster | Enemy Script|
 | GhostBoss | Boss Script|
-| OptionsManager | Game Settings Controller
+| OptionsManager | Game Settings Controller|
+| DynamicEnvironmentController | Controller that defines the movement of any dynamic environment pieces|
+
+### **Design Decisions:**
+Ambedo is designed with the idea that the player should understand and feel the weight of their actions. 
