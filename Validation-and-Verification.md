@@ -493,105 +493,105 @@ Results (Pass/Fail): Pass
 
 Test Number: 33
 
-Test Author:
+Test Author: Zhiwen Yang
 
 Test Name: PlayerCouldNotDestroyWall
 
 Requirements Satisfied:
 
-Justification:
+Justification: Player could not destroy the wall without the weapon on
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 34
 
-Test Author:
+Test Author: Zhiwen Yang
 
 Test Name: PlayerDestroyWall
 
 Requirements Satisfied:
 
-Justification:
+Justification: Player could destroy the destroy-able object with weapon.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 35
 
-Test Author:
+Test Author: Zhiwen Yang
 
 Test Name: PlayerNotTouchDeathZone
 
 Requirements Satisfied:
 
-Justification:
+Justification: Player object would not be destroyed when player object is not touching the death zone.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 36
 
-Test Author:
+Test Author: Zhiwen Yang
 
 Test Name: PlayerTouchDeathZone
 
 Requirements Satisfied:
 
-Justification:
+Justification: When player touch the death zone, the player object would be destroyed.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 37
 
-Test Author:
+Test Author: Zhiwen Yang
 
 Test Name: RockEventNotBeenActivated
 
 Requirements Satisfied:
 
-Justification:
+Justification: Rock does not fall down when player is not in the specific area.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 38
 
-Test Author:
+Test Author: Zhiwen Yang
 
 Test Name: RockEventTriggered
 
 Requirements Satisfied:
 
-Justification:
+Justification: Rock falls down when player goes into the specific area.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
 
 Test Number: 39
 
-Test Author:
+Test Author: Zhiwen Yang
 
 Test Name: RockEventDetroyPlayerObject
 
 Requirements Satisfied:
 
-Justification:
+Justification: Rock could kill the player, when player touches the rock.
 
-Results (Pass/Fail):
+Results (Pass/Fail): Pass
 
 ----------------------------------------------------------------------------------------------------------
 
