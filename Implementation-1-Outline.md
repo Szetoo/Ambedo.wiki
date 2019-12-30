@@ -80,4 +80,4 @@
 | DynamicEnvironmentController | Controller that defines the movement of any dynamic environment pieces|
 
 ### **Design Decisions:**
-Ambedo is designed with the idea that the player should understand and feel the weight of their actions. 
+Ambedo is designed with the idea that the player should understand and feel the weight of their actions. A player can choose to kill or not to kill enemies by either attacking them or avoiding them respectively. When a player kills a boss, the player loses their morality and this is reflected visually by a change in the sprite. The background, environments and music are all very melancholic and spooky to represent the cruel nature of this world.
