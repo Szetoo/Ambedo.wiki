@@ -1,5 +1,5 @@
 # **Implementation 1**
-## **Scripts can be found on the "master" branch under "Ambedo/Ambedo (UNITY PROJECT)/Assets/Scripts/"**
+## **Scripts can be found on the "thomas_develop" branch under "Ambedo/Ambedo (UNITY PROJECT)/Assets/Scripts/"**
 
 ### Functionality
  
