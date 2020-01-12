@@ -42,6 +42,7 @@ https://opengameart.org/content/sewer-tileset<br/>
 Level 4 Desert level asset<br/>
 https://assetstore.unity.com/packages/2d/environments/2d-pixel-desert-tile-96897<br/>
 https://opengameart.org/content/free-desert-platformer-tileset<br/>
+https://assetstore.unity.com/packages/2d/environments/free-parallax-desert-background-127453<br/>
 Level 5 Tunnel level asset (part of dark forest castle asset)<br/>
 https://assetstore.unity.com/packages/2d/environments/pixel-dark-forest-136825
 
