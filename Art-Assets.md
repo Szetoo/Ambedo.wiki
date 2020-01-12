@@ -46,5 +46,10 @@ https://opengameart.org/content/free-desert-platformer-tileset<br/>
 https://assetstore.unity.com/packages/2d/environments/free-parallax-desert-background-127453<br/>
 Level 5 Tunnel level asset (part of dark forest castle asset)<br/>
 https://assetstore.unity.com/packages/2d/environments/pixel-dark-forest-136825<br/>
-https://assetstore.unity.com/packages/2d/environments/pixel-lost-game-scene-136069
+https://assetstore.unity.com/packages/2d/environments/pixel-lost-game-scene-136069<br/>
+https://assetstore.unity.com/packages/2d/environments/pixel-art-cave-104412<br/>
+Additional asset<br/>
+https://assetstore.unity.com/packages/2d/textures-materials/12-parallax-pixel-art-background-pack-3-131636<br/>
+https://assetstore.unity.com/packages/2d/environments/pixel-fantasy-strange-world-153243<br/>
+https://assetstore.unity.com/packages/2d/textures-materials/parallax-dusk-mountain-background-53403
 
